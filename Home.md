@@ -22,5 +22,9 @@ Does the site has auth layer?
 - GitHub
 
 
+Does the projects needs CI?
+- CircleCI
+- TravisCI 
+
 
 
