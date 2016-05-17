@@ -9,6 +9,10 @@ Does the site needs REST API? Does your website need to connect with another app
 - Yes
 - No
 
+Do you need a SPA?
+- Yes
+- No
+
 Does the public site has one of this sections?
 - Home
 - Contact
