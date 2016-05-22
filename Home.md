@@ -70,6 +70,10 @@ Do people need to favs things?
 - Yes
 - No
 
+Do people nedd to upload files?
+- Yes
+- No
+
 Do people nedd to write reviews?
 - Yes
 - No
